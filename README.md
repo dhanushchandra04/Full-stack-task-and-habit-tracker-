@@ -1,2 +1,34 @@
 # Full-stack-task-and-habit-tracker-
 Starting a project overview on a full stack habit and task tracker 
+#text
+task-habit-tracker/
+  backend/
+    src/
+      index.js
+      config/
+        db.js
+      middleware/
+        auth.js
+      models/
+        user.js
+        task.js
+        habit.js
+      routes/
+        auth.js
+        tasks.js
+        habits.js
+      controllers/
+        authController.js
+        taskController.js
+        habitController.js
+    package.json
+    .env.example
+  frontend/
+    src/
+      components/
+      pages/
+      api/
+      App.jsx
+      main.jsx
+    package.json
+  README.md
